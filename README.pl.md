@@ -1,5 +1,7 @@
 # TellMyShop
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tellmyshop-tellmyshop-4f4efcbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tellmyshop-tellmyshop-4f4efcbf)
+
 **Prowadź sklep PrestaShop albo WooCommerce z czatu w Claude lub ChatGPT, zwykłymi słowami.**
 
 TellMyShop to moduł do PrestaShop i wtyczka do WordPress i WooCommerce. Łączy sklep z czatem, którego już używasz. Piszesz, czego potrzebujesz („popraw opisy meta w kategorii Buty”, „dlaczego tego produktu nie ma w Google?”), czat czyta sklep, przygotowuje zmianę i pokazuje podgląd. Nic się nie zapisze bez twojej zgody, a każdą zmianę cofniesz.

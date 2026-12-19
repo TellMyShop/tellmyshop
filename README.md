@@ -1,5 +1,7 @@
 # TellMyShop
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tellmyshop-tellmyshop-4f4efcbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tellmyshop-tellmyshop-4f4efcbf)
+
 **Run your PrestaShop or WooCommerce store from Claude or ChatGPT, in plain words.**
 
 TellMyShop is a module for PrestaShop and a plugin for WordPress and WooCommerce. It connects your store to the chat you already use. You write what you need ("fix the meta descriptions in the Shoes category", "why is this product not in Google?"), the chat reads the store, prepares the change and shows you a preview. Nothing is saved until you approve it, and every change can be undone.
